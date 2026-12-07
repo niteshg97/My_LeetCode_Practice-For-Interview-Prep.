@@ -18,12 +18,9 @@ class Solution:
                 rightTrees = solve(i + 1, end)
                 for left in leftTrees:
                     for right in rightTrees:
-
                         root = TreeNode(i)
-
                         root.left = left
                         root.right = right
-
                         res.append(root)
 
             return res
