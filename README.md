@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0130-surrounded-regions](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0135-candy) |
 | [0136-single-number](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0136-single-number) |
+| [0149-max-points-on-a-line](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0162-find-peak-element) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0050-powx-n](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0066-plus-one) |
 | [0096-unique-binary-search-trees](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0096-unique-binary-search-trees) |
+| [0149-max-points-on-a-line](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0231-power-of-two) |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0138-copy-list-with-random-pointer](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0142-linked-list-cycle-ii) |
+| [0149-max-points-on-a-line](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0217-contains-duplicate) |
@@ -979,6 +982,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Geometry
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0149-max-points-on-a-line) |
 | [0973-k-closest-points-to-origin](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0973-k-closest-points-to-origin) |
 ## K-D Tree
 |  |
@@ -997,4 +1001,12 @@ A collection of LeetCode questions to ace the coding interview!
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1757-recyclable-and-low-fat-products](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1757-recyclable-and-low-fat-products) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
