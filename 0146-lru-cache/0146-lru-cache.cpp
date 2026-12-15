@@ -1,18 +1,15 @@
 
-#include <unordered_map>
 #include <list>
+#include <unordered_map>
 using namespace std;
-
 class LRUCache {
 private:
     int capacity_;
     list<pair<int, int>> lru_list_;
     unordered_map<int, list<pair<int, int>>::iterator> cache_;
-public:
-    LRUCache(int capacity) {
-        capacity_ = capacity;
-    }
 
+public:
+    LRUCache(int capacity) { capacity_ = capacity; }
     int get(int key) {
         auto it = cache_.find(key);
 
@@ -41,7 +38,6 @@ public:
         cache_[key] = lru_list_.begin();
     }
 };
-
 
 /**
  * Your LRUCache object will be instantiated and called as such:
