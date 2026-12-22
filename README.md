@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2104-sum-of-subarray-ranges](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2149-rearrange-array-elements-by-sign) |
 | [2157-groups-of-strings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2157-groups-of-strings) |
+| [2301-match-substring-after-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2301-match-substring-after-replacement) |
 | [2392-build-a-matrix-with-conditions](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2392-build-a-matrix-with-conditions) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2446-determine-if-two-events-have-conflict) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2157-groups-of-strings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2157-groups-of-strings) |
 | [2182-construct-string-with-repeat-limit](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2182-construct-string-with-repeat-limit) |
+| [2301-match-substring-after-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2301-match-substring-after-replacement) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
@@ -466,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1903-largest-odd-number-in-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1903-largest-odd-number-in-string) |
 | [2157-groups-of-strings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2157-groups-of-strings) |
 | [2182-construct-string-with-repeat-limit](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2182-construct-string-with-repeat-limit) |
+| [2301-match-substring-after-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2301-match-substring-after-replacement) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2446-determine-if-two-events-have-conflict) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2483-minimum-penalty-for-a-shop) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -866,6 +869,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0796-rotate-string) |
+| [2301-match-substring-after-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2301-match-substring-after-replacement) |
 ## Bucket Sort
 |  |
 | ------- |
