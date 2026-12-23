@@ -6,7 +6,7 @@
 
 class Solution:
     def insertionSortList(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        dummy = ListNode(1)
+        dummy = ListNode(0)
         curr = head
         while curr:
             next_node = curr.next
