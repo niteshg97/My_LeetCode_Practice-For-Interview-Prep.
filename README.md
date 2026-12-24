@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0096-unique-binary-search-trees](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0150-evaluate-reverse-polish-notation) |
+| [0172-factorial-trailing-zeroes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0233-number-of-digit-one) |
