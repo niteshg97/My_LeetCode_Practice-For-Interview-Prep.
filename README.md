@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0150-evaluate-reverse-polish-notation](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0233-number-of-digit-one) |
 | [0319-bulb-switcher](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0441-arranging-coins) |
 | [0470-implement-rand10-using-rand7](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0470-implement-rand10-using-rand7) |
@@ -393,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0124-binary-tree-maximum-path-sum](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0131-palindrome-partitioning) |
 | [0213-house-robber-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0213-house-robber-ii) |
+| [0233-number-of-digit-one](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0233-number-of-digit-one) |
 | [0337-house-robber-iii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0337-house-robber-iii) |
 | [0377-combination-sum-iv](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0377-combination-sum-iv) |
 | [0410-split-array-largest-sum](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0410-split-array-largest-sum) |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0143-reorder-list](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0233-number-of-digit-one) |
 | [0234-palindrome-linked-list](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1922-count-good-numbers) |
