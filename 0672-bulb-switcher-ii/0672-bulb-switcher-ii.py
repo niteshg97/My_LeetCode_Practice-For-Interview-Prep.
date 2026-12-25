@@ -1,7 +1,7 @@
 
 class Solution:
     def flipLights(self, n: int, presses: int) -> int:
-        n = min(n, 9)
+        n = min(n, 6)
         states = set()
         for mask in range(16):
             count = bin(mask).count("1")
