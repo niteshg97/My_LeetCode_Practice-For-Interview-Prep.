@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0470-implement-rand10-using-rand7](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0470-implement-rand10-using-rand7) |
 | [0509-fibonacci-number](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0672-bulb-switcher-ii) |
 | [0781-rabbits-in-forest](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0781-rabbits-in-forest) |
 | [0973-k-closest-points-to-origin](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0973-k-closest-points-to-origin) |
 | [1248-count-number-of-nice-subarrays](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1248-count-number-of-nice-subarrays) |
@@ -512,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0662-maximum-width-of-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0785-is-graph-bipartite) |
@@ -547,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0785-is-graph-bipartite) |
@@ -657,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0136-single-number](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0672-bulb-switcher-ii) |
 | [0861-score-after-flipping-matrix](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0861-score-after-flipping-matrix) |
 | [2157-groups-of-strings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2157-groups-of-strings) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2220-minimum-bit-flips-to-convert-number) |
