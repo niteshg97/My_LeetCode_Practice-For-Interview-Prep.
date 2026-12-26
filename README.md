@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0204-count-primes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0233-number-of-digit-one) |
+| [0264-ugly-number-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0264-ugly-number-ii) |
 | [0319-bulb-switcher](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0441-arranging-coins) |
 | [0470-implement-rand10-using-rand7](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0470-implement-rand10-using-rand7) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0205-isomorphic-strings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0264-ugly-number-ii) |
 | [0290-word-pattern](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0355-design-twitter) |
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0131-palindrome-partitioning](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0131-palindrome-partitioning) |
 | [0213-house-robber-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0213-house-robber-ii) |
 | [0233-number-of-digit-one](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0233-number-of-digit-one) |
+| [0264-ugly-number-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0264-ugly-number-ii) |
 | [0337-house-robber-iii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0337-house-robber-iii) |
 | [0377-combination-sum-iv](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0377-combination-sum-iv) |
 | [0410-split-array-largest-sum](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0410-split-array-largest-sum) |
@@ -748,6 +751,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0023-merge-k-sorted-lists](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0264-ugly-number-ii) |
 | [0295-find-median-from-data-stream](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0355-design-twitter) |
