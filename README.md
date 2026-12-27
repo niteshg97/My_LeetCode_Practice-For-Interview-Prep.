@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2614-prime-in-diagonal](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2614-prime-in-diagonal) |
 | [3875-construct-uniform-parity-array-i](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -487,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2446-determine-if-two-events-have-conflict](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2446-determine-if-two-events-have-conflict) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2483-minimum-penalty-for-a-shop) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -584,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2149-rearrange-array-elements-by-sign](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2149-rearrange-array-elements-by-sign) |
 | [2596-check-knight-tour-configuration](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2596-check-knight-tour-configuration) |
 | [3842-toggle-light-bulbs](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
