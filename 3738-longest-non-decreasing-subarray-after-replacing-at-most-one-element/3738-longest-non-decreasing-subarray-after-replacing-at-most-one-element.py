@@ -11,7 +11,7 @@ class Solution:
                 right[i] = right[i + 1] + 1
         ans = max(max(left), max(right))
         for i in range(n):
-            if i > 1:
+            if i > 0:
                 ans = max(ans, left[i - 1] + 1)
             if i < n - 1:
                 ans = max(ans, right[i + 1] + 1)
