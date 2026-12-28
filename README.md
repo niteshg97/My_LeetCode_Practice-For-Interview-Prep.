@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3875-construct-uniform-parity-array-i) |
 | [3894-traffic-signal-color](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3894-traffic-signal-color) |
+| [3966-count-good-integers-in-a-range](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3966-count-good-integers-in-a-range) |
 ## Sorting
 |  |
 | ------- |
@@ -428,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1402-reducing-dishes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1402-reducing-dishes) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3966-count-good-integers-in-a-range](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3966-count-good-integers-in-a-range) |
 ## Recursion
 |  |
 | ------- |
