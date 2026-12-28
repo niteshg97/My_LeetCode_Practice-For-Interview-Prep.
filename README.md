@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3875-construct-uniform-parity-array-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -754,6 +755,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1248-count-number-of-nice-subarrays](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2483-minimum-penalty-for-a-shop) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
