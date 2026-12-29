@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2596-check-knight-tour-configuration](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2596-check-knight-tour-configuration) |
 | [2614-prime-in-diagonal](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2614-prime-in-diagonal) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3842-toggle-light-bulbs) |
@@ -393,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2392-build-a-matrix-with-conditions](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2392-build-a-matrix-with-conditions) |
 | [2596-check-knight-tour-configuration](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2596-check-knight-tour-configuration) |
 | [2614-prime-in-diagonal](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2614-prime-in-diagonal) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -495,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2301-match-substring-after-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2301-match-substring-after-replacement) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2446-determine-if-two-events-have-conflict) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2483-minimum-penalty-for-a-shop) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
@@ -907,6 +910,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0572-subtree-of-another-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0796-rotate-string) |
 | [2301-match-substring-after-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2301-match-substring-after-replacement) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -1033,6 +1037,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0572-subtree-of-another-tree) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -1091,4 +1096,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1201-ugly-number-iii) |
+## Rolling Hash
+|  |
+| ------- |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 <!---LeetCode Topics End-->
