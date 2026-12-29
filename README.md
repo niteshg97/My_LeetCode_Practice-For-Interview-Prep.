@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0016-3sum-closest](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0027-remove-element) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0088-merge-sorted-array) |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0017-letter-combinations-of-a-phone-number](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0022-generate-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0058-length-of-last-word) |
@@ -908,6 +910,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## String Matching
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0572-subtree-of-another-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0796-rotate-string) |
 | [2301-match-substring-after-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2301-match-substring-after-replacement) |
@@ -1101,4 +1104,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
