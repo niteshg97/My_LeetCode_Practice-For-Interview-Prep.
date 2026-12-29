@@ -545,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1448-count-good-nodes-in-binary-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1631-path-with-minimum-effort) |
 | [2596-check-knight-tour-configuration](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2596-check-knight-tour-configuration) |
+| [3528-unit-conversion-i](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3528-unit-conversion-i) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -583,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1631-path-with-minimum-effort](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1631-path-with-minimum-effort) |
 | [1765-map-of-highest-peak](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1765-map-of-highest-peak) |
 | [2596-check-knight-tour-configuration](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2596-check-knight-tour-configuration) |
+| [3528-unit-conversion-i](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3528-unit-conversion-i) |
 ## Simulation
 |  |
 | ------- |
@@ -1000,6 +1002,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2392-build-a-matrix-with-conditions](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2392-build-a-matrix-with-conditions) |
+| [3528-unit-conversion-i](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3528-unit-conversion-i) |
 ## Topological Sort
 |  |
 | ------- |
