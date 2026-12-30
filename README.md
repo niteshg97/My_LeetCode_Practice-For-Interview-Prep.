@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0283-move-zeroes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0283-move-zeroes) |
 | [0324-wiggle-sort-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0349-intersection-of-two-arrays) |
 | [0377-combination-sum-iv](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0377-combination-sum-iv) |
 | [0410-split-array-largest-sum](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0435-non-overlapping-intervals) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0240-search-a-2d-matrix-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0441-arranging-coins) |
 | [0493-reverse-pairs](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0493-reverse-pairs) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0295-find-median-from-data-stream](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0295-find-median-from-data-stream) |
 | [0324-wiggle-sort-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -290,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0234-palindrome-linked-list](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0295-find-median-from-data-stream) |
+| [0349-intersection-of-two-arrays](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -324,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0264-ugly-number-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0264-ugly-number-ii) |
 | [0290-word-pattern](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0349-intersection-of-two-arrays) |
 | [0355-design-twitter](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0355-design-twitter) |
 | [0424-longest-repeating-character-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0451-sort-characters-by-frequency) |
