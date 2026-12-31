@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1631-path-with-minimum-effort](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1631-path-with-minimum-effort) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1710-maximum-units-on-a-truck](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1710-maximum-units-on-a-truck) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [1765-map-of-highest-peak](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1765-map-of-highest-peak) |
 | [1901-find-a-peak-element-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1901-find-a-peak-element-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2053-kth-distinct-string-in-an-array) |
@@ -353,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2085-count-common-words-with-one-occurrence) |
@@ -612,6 +614,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0867-transpose-matrix](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0867-transpose-matrix) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2149-rearrange-array-elements-by-sign) |
 | [2596-check-knight-tour-configuration](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2596-check-knight-tour-configuration) |
 | [3842-toggle-light-bulbs](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3842-toggle-light-bulbs) |
@@ -847,6 +850,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -1025,6 +1029,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0787-cheapest-flights-within-k-stops](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0802-find-eventual-safe-states) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
 | [1791-find-center-of-star-graph](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1791-find-center-of-star-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2392-build-a-matrix-with-conditions](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2392-build-a-matrix-with-conditions) |
