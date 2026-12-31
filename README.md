@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2301-match-substring-after-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2301-match-substring-after-replacement) |
 | [2392-build-a-matrix-with-conditions](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2392-build-a-matrix-with-conditions) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2446-determine-if-two-events-have-conflict) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2596-check-knight-tour-configuration](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2596-check-knight-tour-configuration) |
 | [2614-prime-in-diagonal](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2614-prime-in-diagonal) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1402-reducing-dishes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1402-reducing-dishes) |
 | [1710-maximum-units-on-a-truck](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1710-maximum-units-on-a-truck) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3842-toggle-light-bulbs) |
@@ -690,6 +692,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1710-maximum-units-on-a-truck](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1710-maximum-units-on-a-truck) |
 | [1903-largest-odd-number-in-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1903-largest-odd-number-in-string) |
 | [2182-construct-string-with-repeat-limit](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2182-construct-string-with-repeat-limit) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
@@ -798,6 +801,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1046-last-stone-weight](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1046-last-stone-weight) |
 | [1631-path-with-minimum-effort](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1631-path-with-minimum-effort) |
 | [2182-construct-string-with-repeat-limit](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2182-construct-string-with-repeat-limit) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2497-maximum-star-sum-of-a-graph) |
 ## Tree
 |  |
 | ------- |
@@ -1024,6 +1028,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1791-find-center-of-star-graph](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1791-find-center-of-star-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2392-build-a-matrix-with-conditions](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2392-build-a-matrix-with-conditions) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3528-unit-conversion-i](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3528-unit-conversion-i) |
 ## Topological Sort
 |  |
