@@ -1021,6 +1021,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0787-cheapest-flights-within-k-stops](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0802-find-eventual-safe-states) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [1791-find-center-of-star-graph](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1791-find-center-of-star-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2392-build-a-matrix-with-conditions](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2392-build-a-matrix-with-conditions) |
 | [3528-unit-conversion-i](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3528-unit-conversion-i) |
