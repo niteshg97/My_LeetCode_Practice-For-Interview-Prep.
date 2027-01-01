@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0240-search-a-2d-matrix-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0240-search-a-2d-matrix-ii) |
 | [0278-first-bad-version](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0349-intersection-of-two-arrays) |
+| [0374-guess-number-higher-or-lower](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0374-guess-number-higher-or-lower) |
 | [0410-split-array-largest-sum](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0441-arranging-coins) |
 | [0493-reverse-pairs](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0493-reverse-pairs) |
@@ -1148,4 +1149,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
