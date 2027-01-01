@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0441-arranging-coins) |
@@ -1143,4 +1144,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
