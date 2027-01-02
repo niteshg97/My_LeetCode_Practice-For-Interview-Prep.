@@ -518,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2085-count-common-words-with-one-occurrence](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2085-count-common-words-with-one-occurrence) |
 | [2157-groups-of-strings](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2157-groups-of-strings) |
 | [2182-construct-string-with-repeat-limit](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2182-construct-string-with-repeat-limit) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2262-total-appeal-of-a-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2301-match-substring-after-replacement) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2446-determine-if-two-events-have-conflict) |
@@ -702,6 +703,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1710-maximum-units-on-a-truck](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1710-maximum-units-on-a-truck) |
 | [1903-largest-odd-number-in-string](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/1903-largest-odd-number-in-string) |
 | [2182-construct-string-with-repeat-limit](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2182-construct-string-with-repeat-limit) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -978,6 +980,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/0204-count-primes) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/niteshg97/My_LeetCode_Practice-For-Interview-Prep./tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Rejection Sampling
 |  |
 | ------- |
